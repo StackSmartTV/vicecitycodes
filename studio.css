@@ -25,12 +25,15 @@ body {
   font-family: "Geist", "Segoe UI", system-ui, sans-serif;
   background-color: var(--bg);
   background-image:
+    url("brand/palm-wash.svg"),
     radial-gradient(820px 420px at 8% -8%, rgba(255, 77, 141, 0.38), transparent 58%),
     radial-gradient(680px 380px at 96% 0%, rgba(58, 215, 245, 0.28), transparent 52%),
     radial-gradient(540px 320px at 70% 100%, rgba(255, 150, 70, 0.18), transparent 55%),
     linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
-  background-size: auto, auto, auto, 56px 56px, 56px 56px;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, repeat, repeat;
+  background-size: 100% auto, auto, auto, auto, 56px 56px, 56px 56px;
+  background-position: center top, center, center, center, center, center;
   color: var(--on-dusk);
   line-height: 1.5;
 }
@@ -213,23 +216,60 @@ a.nav-cta { display: none !important; }
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.85rem; }
 .hero-art {
-  width: 360px;
-  max-width: 100%;
-  aspect-ratio: 1 / 1;
-  height: auto;
-  justify-self: end;
+  position: relative;
+  width: 100%;
+  height: 360px;
+  justify-self: stretch;
   border-radius: 22px;
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.28);
   box-shadow: 0 0 0 1px rgba(255, 77, 141, 0.25), 0 18px 50px rgba(8, 4, 24, 0.35), 0 0 48px rgba(255, 77, 141, 0.22);
-  background: #120818;
+  background: #140c2e url("brand/hero-miami.svg") center / cover no-repeat;
 }
 .hero-art img {
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  width: 312px;
+  height: 312px;
+  max-width: 78%;
+  left: 50%;
+  top: 48%;
+  transform: translate(-50%, -50%);
   object-fit: contain;
+  border-radius: 20px;
+  box-shadow: 0 18px 36px rgba(8, 4, 24, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+.flash-home-card {
+  display: grid;
+  grid-template-columns: minmax(280px, 1.45fr) minmax(220px, 0.7fr);
+  gap: 0.85rem;
+  align-items: center;
+  background: rgba(251, 248, 255, 0.94);
+  color: var(--ink);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 20px;
+  padding: 0.65rem;
+  box-shadow: var(--shadow);
+}
+.flash-shot {
+  display: block;
+  border-radius: 16px;
+  overflow: hidden;
+  line-height: 0;
+}
+.flash-shot img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  object-position: center;
   display: block;
 }
+.flash-copy { padding: 0.25rem 0.55rem 0.25rem 0.15rem; }
+.flash-copy h2 { color: var(--ink); font-size: 0.72rem; font-weight: 650; letter-spacing: 0.16em; text-transform: uppercase; }
+.flash-copy h3 { margin: 0.15rem 0 0.25rem; font-size: 1.55rem; letter-spacing: -0.03em; }
+.flash-copy p { margin: 0.2rem 0 0; color: var(--muted); }
+.flash-home a { color: #0c6e84; }
+.flash-home .btn-primary { color: #fff; }
+.flash-copy .btn { margin-top: 0.7rem; }
 .more { padding-top: 0.2rem; }
 .more h2 {
   margin: 0 0 0.45rem;
@@ -668,10 +708,12 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
     border-color: rgba(255, 255, 255, 0.16);
   }
   .topbar.nav-open a.nav-cta { display: inline-flex !important; margin-top: 0.3rem; }
-  .hero-grid, .ethos, .band, .more-grid, .studio-grid, .play-layout, .legal-grid, .ad-row { grid-template-columns: 1fr; }
+  .hero-grid, .ethos, .band, .more-grid, .flash-home-card, .studio-grid, .play-layout, .legal-grid, .ad-row { grid-template-columns: 1fr; }
   .project-grid { grid-template-columns: 1fr 1fr; }
   .project-media { height: 120px; }
-  .hero-art { justify-self: center; width: min(280px, 86vw); aspect-ratio: 1 / 1; height: auto; }
+  .hero-art { width: min(100%, 520px); height: 280px; justify-self: center; }
+  .hero-art img { width: min(210px, 72%); height: auto; aspect-ratio: 1 / 1; }
+  .flash-shot img { height: 180px; }
   .footer-meta, .socials { text-align: left; justify-content: flex-start; }
 }
 @media (max-width: 680px) {

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900">
+  <g fill="#140c28" opacity="0.55">
+    <g transform="translate(40 980) scale(1.15)">
+      <path d="M0 0 C18 -70 8 -160 -16 -250" fill="none" stroke="#140c28" stroke-width="22" stroke-linecap="round"/>
+      <g transform="translate(-16 -250)">
+        <path d="M0 0 C-30 -10 -90 -4 -160 28 C-86 -12 -30 4 0 0"/>
+        <path d="M0 0 C-36 -40 -70 -130 -30 -190 C-36 -110 -12 -40 0 0"/>
+        <path d="M0 0 C8 -60 40 -160 80 -200 C30 -120 6 -50 0 0"/>
+        <path d="M0 0 C34 -28 120 -36 180 0 C100 -34 34 -10 0 0"/>
+        <path d="M0 0 C40 8 100 40 140 78 C80 20 28 4 0 0"/>
+        <path d="M0 0 C-10 24 -80 50 -140 40 C-70 32 -22 10 0 0"/>
+      </g>
+    </g>
+    <g transform="translate(1380 220) scale(0.72) rotate(8)">
+      <path d="M0 0 C16 -60 6 -140 -14 -220" fill="none" stroke="#140c28" stroke-width="20" stroke-linecap="round"/>
+      <g transform="translate(-14 -220)">
+        <path d="M0 0 C-28 -8 -80 -2 -140 24 C-76 -10 -26 4 0 0"/>
+        <path d="M0 0 C-30 -36 -60 -120 -24 -176 C-32 -100 -10 -36 0 0"/>
+        <path d="M0 0 C6 -54 36 -150 72 -186 C26 -110 4 -44 0 0"/>
+        <path d="M0 0 C30 -24 108 -32 164 2 C90 -30 30 -8 0 0"/>
+        <path d="M0 0 C36 6 90 36 126 70 C72 18 24 4 0 0"/>
+      </g>
+    </g>
+  </g>
+</svg>

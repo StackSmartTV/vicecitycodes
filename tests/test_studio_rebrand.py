@@ -66,6 +66,13 @@ class StudioRebrandTest(unittest.TestCase):
         self.assertNotIn("id6826790350?uo", index)
         self.assertIn(DISCLAIMER, index)
         self.assertIn("https://linktr.ee/DadeMadeStudios", index)
+        self.assertIn("flash-games/#math-slash", index)
+        self.assertIn("Slice the tiles that solve the equation.", index)
+        self.assertIn("andy-shi88", index)
+        self.assertIn("GPL-3.0", index)
+        self.assertIn("flash-games/shots/math-slash.webp", index)
+        self.assertNotIn("we have a license to host", index)
+        self.assertTrue((ROOT / "flash-games" / "shots" / "math-slash.webp").is_file())
         for banned in INVENTED:
             self.assertNotIn(banned, index)
         for href in LEGAL:
