@@ -50,7 +50,10 @@ class StudioRebrandTest(unittest.TestCase):
         self.assertIn(ADDRESS, index)
         self.assertIn("unofficial fan-made companion app", index)
         self.assertIn("Vice Codes Hub", index)
-        self.assertIn("coming to iPhone", index)
+        self.assertIn("https://apps.apple.com/us/app/super-squad-dash/id6826422576", index)
+        self.assertIn("https://apps.apple.com/us/app/vice-codes-cheat-guide/id6826790350", index)
+        self.assertNotIn("park-crown", index)
+        self.assertNotIn("id6826790350?uo", index)
         self.assertIn(DISCLAIMER, index)
         self.assertIn("https://linktr.ee/DadeMadeStudios", index)
         for banned in INVENTED:
