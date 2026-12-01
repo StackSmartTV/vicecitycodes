@@ -11,7 +11,6 @@ DISCLAIMER = (
     "endorsed by, or sponsored by Rockstar Games or Take-Two Interactive. "
     "All trademarks belong to their owners."
 )
-ADDRESS = "12818 SW 8th St #1068"
 LEGAL = (
     "privacy.html",
     "terms.html",
@@ -46,8 +45,19 @@ class StudioRebrandTest(unittest.TestCase):
     def test_homepage_is_the_studio_and_keeps_the_app_sentence(self) -> None:
         index = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("Dade-Made Studios", index)
-        self.assertIn("Alejandro Sanchez", index)
-        self.assertIn(ADDRESS, index)
+        self.assertNotIn("Alejandro Sanchez", index)
+        self.assertNotIn("12818 SW 8th St", index)
+        self.assertNotIn("33184", index)
+        contact = (ROOT / "contact.html").read_text(encoding="utf-8")
+        spanish = (ROOT / "es" / "contacto.html").read_text(encoding="utf-8")
+        for page in (contact, spanish):
+            self.assertNotIn("Alejandro Sanchez", page)
+            self.assertNotIn("12818 SW 8th St", page)
+            self.assertNotIn("33184", page)
+            self.assertIn("mdecoded303@gmail.com", page)
+        for name in ("privacy.html", "terms.html"):
+            legal = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn("12818 SW 8th St #1068", legal)
         self.assertIn("unofficial fan-made companion app", index)
         self.assertIn("Vice Codes Hub", index)
         self.assertIn("https://apps.apple.com/us/app/super-squad-dash/id6826422576", index)
