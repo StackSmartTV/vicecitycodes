@@ -751,3 +751,38 @@ footer .fan-disclaimer {
 .vqz-ans p{margin:.2rem 0 0}
 .vqz-ans a{color:var(--neon-cyan);text-decoration:underline}
 /* /vch-quiz */
+
+/* vch-patches v1: GTA 6 update tracker */
+.vpt{margin-top:1rem;border:1px solid rgba(255,45,149,.4)}
+.vpt h3{margin-bottom:.3rem}
+.vpt-note{font-size:.92rem;color:var(--muted);margin-bottom:.7rem}
+.vpt-tool{display:grid;gap:.45rem;margin-bottom:.8rem}
+.vpt-tool[hidden]{display:none}
+.vpt-lab{font-weight:700;color:var(--text)}
+.vpt-sel{min-height:44px;max-width:100%;padding:.4rem .7rem;border-radius:10px;border:1px solid rgba(0,240,255,.55);background:#140a26;color:var(--text);font:600 .95rem system-ui,sans-serif}
+.vpt-sel:focus-visible{outline:2px solid #ff2d95;outline-offset:2px}
+.vpt-out{margin:0;padding:.55rem .75rem;border-radius:10px;font-size:.92rem;line-height:1.45}
+.vpt-out:empty{display:none}
+.vpt-out.is-ok{border:1px solid #3ddc97;background:rgba(61,220,151,.1);color:var(--text)}
+.vpt-out.is-ok strong{color:#3ddc97}
+.vpt-out.is-behind{border:1px solid #ffb547;background:rgba(255,181,71,.1);color:var(--text)}
+.vpt-out.is-behind strong{color:#ffb547}
+.vpt-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+@media (min-width:900px){.vpt-list{grid-template-columns:repeat(2,1fr)}}
+.vpt-item{border:1px solid rgba(201,179,230,.28);border-left:4px solid #00f0ff;border-radius:10px;padding:.6rem .8rem;min-width:0}
+.vpt-item p{margin:0 0 .3rem}
+.vpt-item p:last-child{margin-bottom:0}
+.vpt-top{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;font-size:.85rem;color:var(--muted)}
+.vpt-top time{font-weight:700;color:var(--neon-cyan)}
+.vpt-badge,.vpt-flag{display:inline-block;padding:.05rem .5rem;border-radius:999px;font:700 .72rem/1.5 system-ui,sans-serif;letter-spacing:.03em;text-transform:uppercase}
+.vpt-new{background:#ff2d95;color:#fff}
+.vpt-flag{display:none}
+.vpt-miss{border-left-color:#ffb547}
+.vpt-miss .vpt-flag-miss{display:inline-block;background:#ffb547;color:#1a0d2e}
+.vpt-mine{border-left-color:#3ddc97}
+.vpt-mine .vpt-flag-mine{display:inline-block;background:#3ddc97;color:#0d1f17}
+.vpt-ver{overflow-wrap:anywhere}
+.vpt-meta{font-size:.85rem;color:var(--muted)}
+.vpt-sum{font-size:.9rem;color:var(--text)}
+.vpt-sum a{color:var(--neon-cyan);text-decoration:underline}
+/* /vch-patches */
