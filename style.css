@@ -751,3 +751,6 @@ footer .fan-disclaimer {
 .vqz-ans p{margin:.2rem 0 0}
 .vqz-ans a{color:var(--neon-cyan);text-decoration:underline}
 /* /vch-quiz */
+
+.archive-note{max-width:1050px;margin:1rem auto 0;padding:.8rem 1rem;border:1px solid #3a1a55;border-radius:12px;background:rgba(26,10,40,.85);color:#f0e6ff}
+.archive-note a{color:#00f0ff}

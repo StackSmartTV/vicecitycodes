@@ -2,21 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://vicecodeshub.com/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>daily</changefreq>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://vicecodeshub.com/"/>
+  </url>
+  <url>
+    <loc>https://vicecodeshub.com/vice-codes.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vicecodeshub.com/vice-codes.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://vicecodeshub.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vicecodeshub.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vicecodeshub.com/vice-codes.html"/>
+  </url>
+  <url>
+    <loc>https://vicecodeshub.com/flash-games/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://vicecodeshub.com/es/</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://vicecodeshub.com/"/>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vicecodeshub.com/vice-codes.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://vicecodeshub.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vicecodeshub.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vicecodeshub.com/vice-codes.html"/>
   </url>
   <url>
     <loc>https://vicecodeshub.com/gta-5-cheats.html</loc>

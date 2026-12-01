@@ -2,7 +2,7 @@
 """Regenerate feed/v1/content.json from the site's cheat table and launch facts.
 
 The published HTML is committed output (GitHub Pages serves the repo root).
-Run this after gta-5-cheats.html, index.html, or sitegen/news.json changes,
+Run this after gta-5-cheats.html, vice-codes.html, or sitegen/news.json changes,
 then commit feed/v1/content.json:
 
     python3 -m sitegen.build
