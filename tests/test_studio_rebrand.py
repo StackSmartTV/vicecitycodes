@@ -33,6 +33,12 @@ INVENTED = (
     "Crafting Worlds That Endure",
     "Join the Studio",
     "Coming Soon",
+    "the ones the site already documents",
+    "No store badges",
+    "Four habits",
+    "The work on this site is the work",
+    "pages that already exist",
+    "no longer the front page",
 )
 
 
