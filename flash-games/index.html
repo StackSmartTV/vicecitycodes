@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; connect-src 'self' https:; frame-src https:; media-src 'self' https:; worker-src 'self' blob: https:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flash Games | Dade-Made Studios</title>
+  <meta name="description" content="Play licensed Flash games in the browser with Ruffle. Math Slash is included under GPL-3.0, with credit and a link to the author's source.">
+  <link rel="canonical" href="https://vicecodeshub.com/flash-games/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dade-Made Studios">
+  <meta property="og:title" content="Flash Games | Dade-Made Studios">
+  <meta property="og:description" content="Licensed Flash games in the browser, played with Ruffle. Each game lists its author and license.">
+  <meta property="og:url" content="https://vicecodeshub.com/flash-games/">
+  <meta property="og:image" content="https://vicecodeshub.com/brand/dade-made-logo-neon.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flash Games | Dade-Made Studios">
+  <meta name="twitter:description" content="Licensed Flash games in the browser, played with Ruffle. Each game lists its author and license.">
+  <meta name="twitter:image" content="https://vicecodeshub.com/brand/dade-made-logo-neon.jpg">
+  <link rel="icon" href="../brand/dade-made-logo-day.jpg" type="image/jpeg">
+  <link rel="preload" href="../brand/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../studio.css">
+<!-- Google tag (gtag.js) with Consent Mode v2.
+     EEA/UK/CH: everything denied until Google's consent message (ads) and our banner (analytics) update it.
+     Elsewhere: ads follow the US opt-out model (Google's US state message); GPC or our own opt-out denies ad data.
+     Analytics stays denied everywhere until the visitor taps Accept on our banner. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  var vccAdsOptOut = (function(){try{return navigator.globalPrivacyControl===true||localStorage.getItem('vcc-ads-optout')==='1';}catch(e){return navigator.globalPrivacyControl===true;}})();
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+    'wait_for_update': 500
+  });
+  gtag('consent', 'default', {
+    'ad_storage': vccAdsOptOut ? 'denied' : 'granted',
+    'ad_user_data': vccAdsOptOut ? 'denied' : 'granted',
+    'ad_personalization': vccAdsOptOut ? 'denied' : 'granted',
+    'analytics_storage': 'denied'
+  });
+  gtag('set', 'ads_data_redaction', true);
+  if (vccAdsOptOut) {
+    gtag('set', 'restricted_data_processing', true);
+    (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
+  }
+  (function(){try{if(navigator.globalPrivacyControl!==true&&localStorage.getItem('vcc-consent')==='granted'){gtag('consent','update',{'analytics_storage':'granted'});}}catch(e){}})();
+  gtag('js', new Date());
+  gtag('config', 'G-RCMHE7MJPD', {
+    'allow_google_signals': false,
+    'allow_ad_personalization_signals': false
+  });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCMHE7MJPD"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4487667124440052"
+     crossorigin="anonymous"></script>
+<script>
+  window.RufflePlayer = window.RufflePlayer || {};
+  window.RufflePlayer.config = {
+    polyfills: false,
+    autoplay: "on",
+    unmuteOverlay: "visible",
+    letterbox: "on",
+    splashScreen: false,
+    showSwfDownload: false,
+    openUrlMode: "deny",
+    allowFullscreen: true,
+    logLevel: "warn"
+  };
+</script>
+<script src="ruffle/ruffle.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../" aria-label="Dade-Made Studios home">
+        <img class="brand-mark" src="../brand/dade-made-logo-day.jpg" width="48" height="48" alt="">
+        <span class="brand-type"><span class="brand-name">Dade-Made</span><span class="brand-sub">Studios</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="../">Home</a>
+        <a href="../#games">Games</a>
+        <a href="./" aria-current="page">Flash Games</a>
+        <a href="../#studio">Studio</a>
+        <a href="../news.html">News</a>
+        <a href="../contact.html">Contact</a>
+        <a class="btn btn-primary nav-cta" href="#stage">Play</a>
+      </nav>
+      <a class="btn btn-primary top-cta" href="#stage">Play <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <header class="page-intro">
+      <p class="kicker"><i aria-hidden="true"></i> Browser arcade</p>
+      <h1>Flash games</h1>
+      <p class="lede">Play in the browser with Ruffle. Every game on this page names its author and license. Copyrighted Flash portals are not part of the arcade.</p>
+    </header>
+
+    <section class="play-layout" aria-label="Player">
+      <div class="stage-card">
+        <div class="stage" id="stage"></div>
+        <div class="stage-bar">
+          <p id="game-status" role="status">Choose a game.</p>
+          <button type="button" class="btn btn-ghost" id="fullscreen">Full screen</button>
+        </div>
+      </div>
+      <aside class="side-card">
+        <h2>Library</h2>
+        <ul class="game-list" id="game-list"></ul>
+        <div id="game-credit"></div>
+        <details class="add-game">
+          <summary>Add a game</summary>
+          <ol>
+            <li>Confirm the author released the whole game as public domain, CC BY, CC BY-SA, MIT, BSD, Apache, or GPL. Skip non-commercial licenses. The site runs ads.</li>
+            <li>Put the SWF in <code>flash-games/swf/</code> and the license text in <code>flash-games/licenses/</code>.</li>
+            <li>Add an entry to the list in <code>flash-games/games.js</code>: id, title, file, author, year, license, licenseUrl, sourceUrl, sourceCommit, summary, notes.</li>
+          </ol>
+        </details>
+      </aside>
+    </section>
+
+    <p class="sub play-note">Use a mouse on a computer, or a tap on a phone. Ruffle turns that tap into a click. If a game needs a keyboard, its notes say so.</p>
+    <div class="ad-slot"><div class="ad-wrap ad-top">
+      <span class="ad-label">Advertisement</span>
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4487667124440052" data-ad-slot="1896883985" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div></div>
+  </main>
+
+  <div class="ad-slot"><div class="ad-wrap ad-bottom">
+    <span class="ad-label">Advertisement</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4487667124440052" data-ad-slot="9127884624" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div></div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="brand" href="../" aria-label="Dade-Made Studios home">
+          <img class="brand-mark" src="../brand/dade-made-logo-day.jpg" width="48" height="48" alt="">
+          <span class="brand-type"><span class="brand-name">Dade-Made</span><span class="brand-sub">Studios</span></span>
+        </a>
+        <div class="footer-meta">
+          <p>Miami, FL</p>
+          <p>© 2026 Dade-Made Studios LLC</p>
+          <div class="socials">
+            <a href="https://www.youtube.com/@yeaireallydidit" target="_blank" rel="noopener" aria-label="YouTube Yea I Really Did It"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg></a>
+            <a href="https://www.instagram.com/dademademgmt" target="_blank" rel="noopener" aria-label="Instagram dademademgmt"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://x.com/CourtSideChaosX" target="_blank" rel="noopener" aria-label="X CourtSideChaosX"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 10.3 22.4 2h-1.8l-6.7 7.2L8.4 2H2l8.1 11.2L2 22h1.8l7.1-7.6L15.6 22H22l-7.3-11.7Zm-2.5 2.7-.8-1.1L4.6 3.3h2.8l5.2 7 .8 1.1 6.8 9.2h-2.8l-5.2-7.6Z"/></svg></a>
+            <a href="https://linktr.ee/DadeMadeStudios" target="_blank" rel="noopener" aria-label="Linktree"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.4 2.2 3.6 5 3.6 8s-1.2 5.8-3.6 8c-2.4-2.2-3.6-5-3.6-8s1.2-5.8 3.6-8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="legal-grid">
+        <div>
+          <h3>Site</h3>
+          <a href="../privacy.html">Privacy Policy</a>
+          <a href="../terms.html">Terms</a>
+          <a href="../accessibility.html">Accessibility</a>
+          <a href="../contact.html">Contact</a>
+        </div>
+        <div>
+          <h3>Super Squad Dash</h3>
+          <a href="../super-squad-dash/privacy.html">Privacy Policy</a>
+          <a href="../super-squad-dash/terms.html">Terms</a>
+        </div>
+        <div>
+          <h3>Gloopernova</h3>
+          <a href="../gloopernova/privacy.html">Privacy Policy</a>
+          <a href="../gloopernova/terms.html">Terms</a>
+        </div>
+        <div>
+          <h3>Park Crown</h3>
+          <a href="../parkcrown/privacy.html">Privacy Policy</a>
+          <a href="../parkcrown/terms.html">Terms</a>
+        </div>
+        <div>
+          <h3>Vice Codes Hub</h3>
+          <a href="../vice-codes-hub/privacy.html">Privacy Policy</a>
+          <a href="../vice-codes-hub/terms.html">Terms</a>
+          <a href="../vice-codes.html">GTA archive</a>
+        </div>
+      </div>
+      <p class="fan-disclaimer">Vice Codes Hub is an unofficial fan site and app. Not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive. All trademarks belong to their owners.</p>
+      <p class="cc-footer"><button type="button" class="cc-link" data-cookie-settings>Cookie settings</button> · <a href="../privacy.html#do-not-sell">Do Not Sell or Share My Personal Information</a></p>
+    </div>
+  </footer>
+  <script src="games.js"></script>
+  <script src="player.js" defer></script>
+  <script src="../studio.js" defer></script>
+  <script src="../consent.js" defer></script>
+</body>
+</html>

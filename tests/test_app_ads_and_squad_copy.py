@@ -45,11 +45,12 @@ class SuperSquadDashCopyTest(unittest.TestCase):
             self.assertNotIn("gta", lowered, path)
             self.assertNotIn("rockstar", lowered, path)
 
-    def test_marketing_page_has_no_store_link(self) -> None:
+    def test_marketing_page_links_the_live_listing(self) -> None:
         index = (ROOT / "super-squad-dash" / "index.html").read_text(encoding="utf-8")
-        self.assertIn("Coming to the App Store", index)
+        self.assertIn("On the App Store", index)
+        self.assertIn("https://apps.apple.com/us/app/super-squad-dash/id6826422576", index)
+        self.assertNotIn("Coming to the App Store", index)
         self.assertIn(RATED, index)
-        self.assertNotIn("apps.apple.com", index)
 
     def test_privacy_matches_build_15_ads(self) -> None:
         privacy = (ROOT / "super-squad-dash" / "privacy.html").read_text(encoding="utf-8")

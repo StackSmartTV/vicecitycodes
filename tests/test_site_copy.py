@@ -18,7 +18,7 @@ class SiteCopyTest(unittest.TestCase):
         index = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("unofficial fan-made companion app", index)
         self.assertIn("Vice Codes Hub", index)
-        self.assertIn("coming to iPhone", index)
+        self.assertIn("https://apps.apple.com/us/app/vice-codes-cheat-guide/id6826790350", index)
         self.assertNotIn("Our official", index)
         for path in ROOT.rglob("*.html"):
             text = path.read_text(encoding="utf-8").lower()
