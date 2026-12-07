@@ -1,8 +1,19 @@
-/* vch-tgapicks v1: Game Awards 2026 fan ballot (device-only storage, no network) */
+/* vch-tgapicks v2: Game Awards 2026 fan ballot (device-only storage, no network) */
 (function(){
   var KEY='vch-tga',saved={};
   try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){saved={};}
   function save(){try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}}
+  /* v2 (2026-12-07): show-night clock. Static text is the no-JS fallback. Show: Dec 10 2026 7:30 PM ET = 00:30 UTC Dec 11 */
+  var SHOW=Date.UTC(2026,11,11,0,30,0),clocks=document.querySelectorAll('.vtga-clock');
+  function tick(){
+    var d=SHOW-Date.now(),txt;
+    if(d>0){var m=Math.floor(d/60000),dd=Math.floor(m/1440),hh=Math.floor(m%1440/60),mm=m%60;
+      txt='The Game Awards start in '+(dd?dd+' d ':'')+hh+' h '+mm+' min (Thu, Dec 10, 7:30 PM ET).';}
+    else if(d>-4*3600000)txt='The Game Awards are on now or just ended. Check thegameawards.com for winners.';
+    else txt='The Game Awards 2026 have aired. See who won at thegameawards.com.';
+    clocks.forEach(function(c){c.textContent=txt;});
+  }
+  if(clocks.length){tick();setInterval(tick,30000);}
   document.querySelectorAll('.vtga').forEach(function(box){
     var cats=box.querySelectorAll('.vtga-q'),out=box.querySelector('.vtga-count'),
         copy=box.querySelector('.vtga-copy'),clear=box.querySelector('.vtga-clear'),fired=false,msg='';
