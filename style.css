@@ -817,3 +817,32 @@ footer .fan-disclaimer {
 /* v2 clock */
 .vtga-clock{display:inline-block;margin:0 0 .6rem;padding:.35rem .8rem;border-radius:999px;background:rgba(255,196,0,.12);border:1px solid rgba(255,196,0,.5);color:#ffc400;font:700 .9rem/1.3 system-ui,sans-serif}
 /* /vch-tgapicks */
+
+/* vch-missionfix v1: GTA 6 mission fix lookup */
+.vmf{margin-top:1rem;border:1px solid rgba(0,240,255,.4)}
+.vmf h3{margin-bottom:.3rem}
+.vmf-note{font-size:.92rem;color:var(--muted);margin-bottom:.7rem}
+.vmf-tool{display:grid;gap:.45rem;margin-bottom:.8rem}
+.vmf-tool[hidden]{display:none}
+.vmf-lab2{font-weight:700;color:var(--text)}
+.vmf-q{min-height:44px;width:100%;max-width:32rem;box-sizing:border-box;padding:.45rem .75rem;border-radius:10px;border:1px solid rgba(0,240,255,.55);background:#140a26;color:var(--text);font:600 1rem system-ui,sans-serif}
+.vmf-q::placeholder{color:var(--muted);opacity:.9}
+.vmf-q:focus-visible{outline:2px solid #ff2d95;outline-offset:2px}
+.vmf-out{margin:0;font-size:.92rem;color:var(--text)}
+.vmf-out:empty{display:none}
+.vmf-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+@media (min-width:900px){.vmf-list{grid-template-columns:repeat(2,1fr)}}
+.vmf-item{border:1px solid rgba(201,179,230,.28);border-left:4px solid #3ddc97;border-radius:10px;padding:.6rem .8rem;min-width:0}
+.vmf-item[hidden]{display:none}
+.vmf-item p{margin:0 0 .3rem}
+.vmf-item p:last-child{margin-bottom:0}
+.vmf-top{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.vmf-name{color:var(--text);overflow-wrap:anywhere}
+.vmf-badge{display:inline-block;padding:.05rem .5rem;border-radius:999px;background:#3ddc97;color:#0d1f17;font:700 .72rem/1.5 system-ui,sans-serif;letter-spacing:.03em;text-transform:uppercase}
+.vmf-what{font-size:.9rem;color:var(--text)}
+.vmf-todo{font-size:.88rem;color:var(--muted)}
+.vmf-lab{font-weight:700;color:var(--neon-cyan)}
+.vmf-todo a,.vmf-more a{color:var(--neon-cyan);text-decoration:underline}
+.vmf-more{margin-top:.7rem;padding:.6rem .8rem;border:1px dashed rgba(255,181,71,.6);border-radius:10px;font-size:.9rem}
+.vmf-more p{margin:0}
+/* /vch-missionfix */
