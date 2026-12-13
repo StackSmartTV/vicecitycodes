@@ -754,3 +754,97 @@ footer .fan-disclaimer {
 
 .archive-note{max-width:1050px;margin:1rem auto 0;padding:.8rem 1rem;border:1px solid #3a1a55;border-radius:12px;background:rgba(26,10,40,.85);color:#f0e6ff}
 .archive-note a{color:#00f0ff}
+/* vch-patches v1: GTA 6 update tracker */
+.vpt{margin-top:1rem;border:1px solid rgba(255,45,149,.4)}
+.vpt h3{margin-bottom:.3rem}
+.vpt-note{font-size:.92rem;color:var(--muted);margin-bottom:.7rem}
+.vpt-tool{display:grid;gap:.45rem;margin-bottom:.8rem}
+.vpt-tool[hidden]{display:none}
+.vpt-lab{font-weight:700;color:var(--text)}
+.vpt-sel{min-height:44px;max-width:100%;padding:.4rem .7rem;border-radius:10px;border:1px solid rgba(0,240,255,.55);background:#140a26;color:var(--text);font:600 .95rem system-ui,sans-serif}
+.vpt-sel:focus-visible{outline:2px solid #ff2d95;outline-offset:2px}
+.vpt-out{margin:0;padding:.55rem .75rem;border-radius:10px;font-size:.92rem;line-height:1.45}
+.vpt-out:empty{display:none}
+.vpt-out.is-ok{border:1px solid #3ddc97;background:rgba(61,220,151,.1);color:var(--text)}
+.vpt-out.is-ok strong{color:#3ddc97}
+.vpt-out.is-behind{border:1px solid #ffb547;background:rgba(255,181,71,.1);color:var(--text)}
+.vpt-out.is-behind strong{color:#ffb547}
+.vpt-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+@media (min-width:900px){.vpt-list{grid-template-columns:repeat(2,1fr)}}
+.vpt-item{border:1px solid rgba(201,179,230,.28);border-left:4px solid #00f0ff;border-radius:10px;padding:.6rem .8rem;min-width:0}
+.vpt-item p{margin:0 0 .3rem}
+.vpt-item p:last-child{margin-bottom:0}
+.vpt-top{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;font-size:.85rem;color:var(--muted)}
+.vpt-top time{font-weight:700;color:var(--neon-cyan)}
+.vpt-badge,.vpt-flag{display:inline-block;padding:.05rem .5rem;border-radius:999px;font:700 .72rem/1.5 system-ui,sans-serif;letter-spacing:.03em;text-transform:uppercase}
+.vpt-new{background:#ff2d95;color:#fff}
+.vpt-flag{display:none}
+.vpt-miss{border-left-color:#ffb547}
+.vpt-miss .vpt-flag-miss{display:inline-block;background:#ffb547;color:#1a0d2e}
+.vpt-mine{border-left-color:#3ddc97}
+.vpt-mine .vpt-flag-mine{display:inline-block;background:#3ddc97;color:#0d1f17}
+.vpt-ver{overflow-wrap:anywhere}
+.vpt-meta{font-size:.85rem;color:var(--muted)}
+.vpt-sum{font-size:.9rem;color:var(--text)}
+.vpt-sum a{color:var(--neon-cyan);text-decoration:underline}
+/* /vch-patches */
+
+/* vch-tgapicks v1: Game Awards 2026 fan ballot */
+.vtga{margin-top:1rem;border:1px solid rgba(255,196,0,.45);scroll-margin-top:5rem}
+.vtga h3{margin-bottom:.3rem}
+.vtga-note{font-size:.92rem;color:var(--muted);margin-bottom:.7rem}
+.vtga-note a,.vtga-src a{color:var(--neon-cyan);text-decoration:underline}
+.vtga-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .6rem;margin-bottom:.6rem}
+.vtga-bar[hidden]{display:none}
+.vtga-count{font:700 .95rem/1.3 system-ui,sans-serif;color:#ffc400;flex:1 1 12rem}
+.vtga-copy,.vtga-clear{min-height:44px;padding:.3rem .9rem;border-radius:999px;border:1px solid rgba(255,196,0,.55);background:transparent;color:var(--text);font:700 .85rem system-ui,sans-serif;cursor:pointer}
+.vtga-copy[hidden],.vtga-clear[hidden]{display:none}
+.vtga-copy:hover,.vtga-copy:focus-visible,.vtga-clear:hover,.vtga-clear:focus-visible{border-color:#ff2d95;color:#ff2d95}
+.vtga-q{border:0;border-top:1px solid rgba(255,255,255,.08);margin:0;padding:.7rem 0 .5rem;min-width:0}
+.vtga-q legend{float:left;width:100%;padding:0;margin-bottom:.45rem;font-weight:700;color:var(--text)}
+.vtga-q legend+*{clear:both}
+.vtga-n{font-weight:400;font-size:.82rem;color:var(--muted)}
+.vtga-done legend .vtga-cat::after{content:" \2713";color:#3ddc97}
+.vtga-opts{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+@media (min-width:700px){.vtga-opts{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.vtga-opts{grid-template-columns:repeat(3,1fr)}}
+.vtga-opts label{display:flex;align-items:center;gap:.55rem;min-height:44px;padding:.35rem .7rem;border:1px solid rgba(201,179,230,.35);border-radius:10px;cursor:pointer;color:var(--text);font-size:.92rem;overflow-wrap:anywhere}
+.vtga-opts label:hover{border-color:#ffc400}
+.vtga-opts input{flex:0 0 auto;width:1.15rem;height:1.15rem;margin:0;accent-color:#ffc400}
+.vtga-opts input:focus-visible{outline:2px solid #00f0ff;outline-offset:2px}
+.vtga-opts label:has(input:checked){border-color:#ffc400;background:rgba(255,196,0,.12)}
+.vtga-opts label:has(input:checked) .vtga-name::after{content:" \2190 your pick";color:#ffc400;font-weight:700;font-size:.82rem}
+.vtga-badge{margin-left:auto;padding:.1rem .5rem;border-radius:999px;background:#ffc400;color:#0d0015;font-size:.75rem}
+.vtga-src{font-size:.82rem;color:var(--muted);margin:.6rem 0 0}
+/* v2 clock */
+.vtga-clock{display:inline-block;margin:0 0 .6rem;padding:.35rem .8rem;border-radius:999px;background:rgba(255,196,0,.12);border:1px solid rgba(255,196,0,.5);color:#ffc400;font:700 .9rem/1.3 system-ui,sans-serif}
+/* /vch-tgapicks */
+
+/* vch-missionfix v1: GTA 6 mission fix lookup */
+.vmf{margin-top:1rem;border:1px solid rgba(0,240,255,.4)}
+.vmf h3{margin-bottom:.3rem}
+.vmf-note{font-size:.92rem;color:var(--muted);margin-bottom:.7rem}
+.vmf-tool{display:grid;gap:.45rem;margin-bottom:.8rem}
+.vmf-tool[hidden]{display:none}
+.vmf-lab2{font-weight:700;color:var(--text)}
+.vmf-q{min-height:44px;width:100%;max-width:32rem;box-sizing:border-box;padding:.45rem .75rem;border-radius:10px;border:1px solid rgba(0,240,255,.55);background:#140a26;color:var(--text);font:600 1rem system-ui,sans-serif}
+.vmf-q::placeholder{color:var(--muted);opacity:.9}
+.vmf-q:focus-visible{outline:2px solid #ff2d95;outline-offset:2px}
+.vmf-out{margin:0;font-size:.92rem;color:var(--text)}
+.vmf-out:empty{display:none}
+.vmf-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+@media (min-width:900px){.vmf-list{grid-template-columns:repeat(2,1fr)}}
+.vmf-item{border:1px solid rgba(201,179,230,.28);border-left:4px solid #3ddc97;border-radius:10px;padding:.6rem .8rem;min-width:0}
+.vmf-item[hidden]{display:none}
+.vmf-item p{margin:0 0 .3rem}
+.vmf-item p:last-child{margin-bottom:0}
+.vmf-top{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.vmf-name{color:var(--text);overflow-wrap:anywhere}
+.vmf-badge{display:inline-block;padding:.05rem .5rem;border-radius:999px;background:#3ddc97;color:#0d1f17;font:700 .72rem/1.5 system-ui,sans-serif;letter-spacing:.03em;text-transform:uppercase}
+.vmf-what{font-size:.9rem;color:var(--text)}
+.vmf-todo{font-size:.88rem;color:var(--muted)}
+.vmf-lab{font-weight:700;color:var(--neon-cyan)}
+.vmf-todo a,.vmf-more a{color:var(--neon-cyan);text-decoration:underline}
+.vmf-more{margin-top:.7rem;padding:.6rem .8rem;border:1px dashed rgba(255,181,71,.6);border-radius:10px;font-size:.9rem}
+.vmf-more p{margin:0}
+/* /vch-missionfix */
