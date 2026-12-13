@@ -3,7 +3,7 @@
 Source of truth:
 - gta-5-cheats.html: the verified GTA 5 cheat table (button combos, PC codes, phone numbers)
 - gta-6-cheats.html: verified GTA 6 cheats (D-pad inputs published by at least two sources)
-- index.html: GTA 6 launch date, platforms, and the pre-launch checklist
+- vice-codes.html: GTA 6 launch date, platforms, and the pre-launch checklist
 - sitegen/news.json: dated news items with source URLs
 
 GTA 6 cheats are never invented. Only codes from the verified tables on the
@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CHEATS_HTML = ROOT / "gta-5-cheats.html"
 GTA6_CHEATS_HTML = ROOT / "gta-6-cheats.html"
-INDEX_HTML = ROOT / "index.html"
+INDEX_HTML = ROOT / "vice-codes.html"
 NEWS_JSON = Path(__file__).resolve().parent / "news.json"
 FEED_PATH = ROOT / "feed" / "v1" / "content.json"
 
@@ -657,7 +657,7 @@ def _checklist_detail(title: str, index_html: str) -> str | None:
             f"Source: {ROCKSTAR_PRELOAD_URL}"
         )
     if "edition" in low:
-        _require("~$79.99" in index_html and "~$99.99" in index_html, "homepage is missing edition prices")
+        _require("~$79.99" in index_html and "~$99.99" in index_html, "vice-codes.html is missing edition prices")
         return (
             "The homepage lists Standard at about $79.99 and Ultimate at about $99.99. "
             "Take-Two's June 24, 2026 announcement lists Standard at $79.99 and Ultimate at $99.99. "
@@ -674,7 +674,7 @@ def _checklist_detail(title: str, index_html: str) -> str | None:
 
 def _checklist(index_html: str) -> list[dict]:
     match = re.search(r"<h3>Pre-Launch Prep</h3>\s*<ul>(.*?)</ul>", index_html, re.S)
-    _require(match is not None, "homepage is missing the Pre-Launch Prep list")
+    _require(match is not None, "vice-codes.html is missing the Pre-Launch Prep list")
     items = re.findall(r"<li>(.*?)</li>", match.group(1), re.S)
     _require(bool(items), "Pre-Launch Prep list is empty")
     checklist = []
@@ -749,14 +749,14 @@ def build_feed(
         _require(platform in cheats_html, f"cheats page is missing platform {platform}")
 
     launch = re.search(r'data-launch="(\d{4}-\d{2}-\d{2})T', index_html)
-    _require(launch is not None, "homepage is missing the GTA 6 data-launch date")
+    _require(launch is not None, "vice-codes.html is missing the GTA 6 data-launch date")
     release = launch.group(1)
-    _require(release == GTA6_RELEASE_DATE, f"homepage launch date is {release}, expected {GTA6_RELEASE_DATE}")
+    _require(release == GTA6_RELEASE_DATE, f"vice-codes.html launch date is {release}, expected {GTA6_RELEASE_DATE}")
     _require(
         "PS5 & Xbox Series X|S" in index_html or "PS5 and Xbox Series X|S" in index_html,
-        "homepage is missing PS5 and Xbox Series X|S",
+        "vice-codes.html is missing PS5 and Xbox Series X|S",
     )
-    _require("Grand Theft Auto VI" in index_html, "homepage is missing the Grand Theft Auto VI title")
+    _require("Grand Theft Auto VI" in index_html, "vice-codes.html is missing the Grand Theft Auto VI title")
 
     gta5_cheats = parse_cheats(cheats_html)
     _require(
