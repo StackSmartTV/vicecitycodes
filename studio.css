@@ -735,3 +735,32 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
   html { scroll-behavior: auto; }
   .btn-primary:hover { filter: none; }
 }
+
+/* Devlog (2026-12-16) */
+.post { max-width: 46rem; margin: 0 auto; }
+.post-body { padding: 1.2rem 1.35rem 1.4rem; }
+.post-body h2 { margin: 1.4rem 0 0.4rem; font-size: 1.25rem; }
+.post-body p, .post-body li { color: var(--ink); font-size: 1rem; line-height: 1.68; }
+.post-body p { margin: 0.6rem 0; }
+.post-body ul { padding-left: 1.2rem; margin: 0.5rem 0; }
+.post-body .fine { color: var(--muted); font-size: 0.88rem; }
+.post-icon { float: right; width: 96px; height: 96px; margin: 0.2rem 0 0.6rem 1rem; border-radius: 22px; }
+.post-body .ad-slot { clear: both; margin: 1.2rem 0; }
+.post-cta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.2rem !important; }
+.post-cta .btn-primary { color: #fff; }
+.post-cta .btn-ghost { color: var(--ink); border-color: rgba(27, 22, 48, 0.3); }
+.read-next { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.8rem; margin: 1rem 0 0.5rem; font-weight: 700; }
+.devlog-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+.devlog-sum { display: block; margin-top: 0.2rem; color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 680px) {
+  .post-body { padding: 1rem 1rem 1.2rem; }
+  .post-icon { width: 72px; height: 72px; border-radius: 16px; }
+  .read-next { flex-direction: column; }
+}
+
+/* Flash page: long credit strings (source URLs, commit hashes) no longer push the page sideways (2026-12-16) */
+.play-layout > * { min-width: 0; }
+.side-card, #game-credit { overflow-wrap: anywhere; }
+@media (max-width: 1120px) {
+  .play-layout { grid-template-columns: minmax(0, 1fr); }
+}
