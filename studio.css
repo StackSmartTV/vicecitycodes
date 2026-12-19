@@ -764,3 +764,18 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 @media (max-width: 1120px) {
   .play-layout { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* About + Contact: studio-styled legal pages (Dec 19, 2026) */
+.legal-page { max-width: 48rem; margin: 1.2rem auto 0.6rem; display: grid; gap: 0.8rem; }
+.legal-page .card { padding: 1.05rem 1.25rem 1.15rem; }
+.legal-page .card h3 { font-size: 1.15rem; margin-bottom: 0.45rem; }
+.legal-page .card p, .legal-page .card li { color: var(--ink); font-size: 1rem; line-height: 1.65; }
+.legal-page .card p { margin: 0.45rem 0; }
+.legal-page .card ul { padding-left: 1.2rem; margin: 0.4rem 0; }
+.legal-page .card li { margin: 0.35rem 0; }
+.legal-page .ad-slot { margin: 0.2rem 0; }
+.legal-page .contact-email { font-size: 1.15rem !important; font-weight: 700; }
+.legal-page .card .btn { margin-top: 0.4rem; }
+.legal-center { text-align: center; }
+.page-intro .updated { color: var(--on-dusk-muted); margin: 0.2rem 0 0; }
+.legal-page .card a.btn-primary { color: #fff; }
