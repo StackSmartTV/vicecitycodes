@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; connect-src 'self' https:; frame-src https:; media-src 'self' https:; worker-src 'self' blob: https:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Vice Codes: Cheat Guide stays up to date without a store update | Dade-Made Studios</title>
+  <meta name="description" content="Behind the scenes of Vice Codes: Cheat Guide: the JSON content feed hosted on vicecodeshub.com, offline-first loading, safe atomic caching, and verified-only codes.">
+  <link rel="canonical" href="https://vicecodeshub.com/devlog/vice-codes-cheat-guide-content-feed.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Dade-Made Studios">
+  <meta property="og:title" content="How Vice Codes: Cheat Guide stays up to date without a store update | Dade-Made Studios">
+  <meta property="og:description" content="Behind the scenes of Vice Codes: Cheat Guide: the JSON content feed hosted on vicecodeshub.com, offline-first loading, safe atomic caching, and verified-only codes.">
+  <meta property="og:url" content="https://vicecodeshub.com/devlog/vice-codes-cheat-guide-content-feed.html">
+  <meta property="og:image" content="https://vicecodeshub.com/brand/app-icons/vice-codes-hub-512.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How Vice Codes: Cheat Guide stays up to date without a store update | Dade-Made Studios">
+  <meta name="twitter:description" content="Behind the scenes of Vice Codes: Cheat Guide: the JSON content feed hosted on vicecodeshub.com, offline-first loading, safe atomic caching, and verified-only codes.">
+  <meta name="twitter:image" content="https://vicecodeshub.com/brand/app-icons/vice-codes-hub-512.webp">
+  <link rel="icon" href="../brand/dade-made-logo-day.jpg" type="image/jpeg">
+  <link rel="preload" href="../brand/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../studio.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BlogPosting","headline":"How Vice Codes: Cheat Guide stays up to date without a store update","datePublished":"2026-12-28","dateModified":"2026-12-28","url":"https://vicecodeshub.com/devlog/vice-codes-cheat-guide-content-feed.html","image":"https://vicecodeshub.com/brand/app-icons/vice-codes-hub-512.webp","author":{"@type":"Organization","name":"Dade-Made Studios LLC","url":"https://vicecodeshub.com/"},"publisher":{"@type":"Organization","name":"Dade-Made Studios LLC","logo":{"@type":"ImageObject","url":"https://vicecodeshub.com/brand/dade-made-logo-day.jpg"}}}
+  </script>
+<!-- Google tag (gtag.js) with Consent Mode v2.
+     EEA/UK/CH: everything denied until Google's consent message (ads) and our banner (analytics) update it.
+     Elsewhere: ads follow the US opt-out model (Google's US state message); GPC or our own opt-out denies ad data.
+     Analytics stays denied everywhere until the visitor taps Accept on our banner. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  var vccAdsOptOut = (function(){try{return navigator.globalPrivacyControl===true||localStorage.getItem('vcc-ads-optout')==='1';}catch(e){return navigator.globalPrivacyControl===true;}})();
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+    'wait_for_update': 500
+  });
+  gtag('consent', 'default', {
+    'ad_storage': vccAdsOptOut ? 'denied' : 'granted',
+    'ad_user_data': vccAdsOptOut ? 'denied' : 'granted',
+    'ad_personalization': vccAdsOptOut ? 'denied' : 'granted',
+    'analytics_storage': 'denied'
+  });
+  gtag('set', 'ads_data_redaction', true);
+  if (vccAdsOptOut) {
+    gtag('set', 'restricted_data_processing', true);
+    (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
+  }
+  (function(){try{if(navigator.globalPrivacyControl!==true&&localStorage.getItem('vcc-consent')==='granted'){gtag('consent','update',{'analytics_storage':'granted'});}}catch(e){}})();
+  gtag('js', new Date());
+  gtag('config', 'G-RCMHE7MJPD', {
+    'allow_google_signals': false,
+    'allow_ad_personalization_signals': false
+  });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCMHE7MJPD"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4487667124440052"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../" aria-label="Dade-Made Studios home">
+        <img class="brand-mark" src="../brand/dade-made-logo-mark-96.webp" width="48" height="48" alt="">
+        <span class="brand-type"><span class="brand-name">Dade-Made</span><span class="brand-sub">Studios</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="../">Home</a>
+        <a href="../#games">Games</a>
+        <a href="../flash-games/">Flash Games</a>
+        <a href="../#studio">Studio</a>
+        <a href="../devlog/" aria-current="page">Devlog</a>
+        <a href="../contact.html">Contact</a>
+        <a class="btn btn-primary nav-cta" href="../flash-games/">Play Flash Games</a>
+      </nav>
+      <a class="btn btn-primary top-cta" href="../flash-games/">Play Flash Games <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article class="post" aria-labelledby="post-title">
+      <header class="page-intro">
+        <p class="kicker"><i aria-hidden="true"></i> Devlog · <time datetime="2026-12-28">December 28, 2026</time></p>
+        <h1 id="post-title">How Vice Codes: Cheat Guide stays up to date without a store update</h1>
+        <p class="lede">The JSON content feed on vicecodeshub.com, offline-first loading, safe caching, and why only verified codes appear in the app.</p>
+      </header>
+
+      <div class="post-body card">
+        <img class="post-icon" src="../brand/app-icons/vice-codes-hub-512.webp" width="512" height="512" alt="Vice Codes Hub app icon" loading="lazy" decoding="async">
+        <p><a href="https://apps.apple.com/us/app/vice-codes-cheat-guide/id6826790350" target="_blank" rel="noopener">Vice Codes: Cheat Guide</a> is our unofficial, fan-made companion app for story-mode cheat codes. It reached the App Store on November 6, 2026, and version 1.1.0 followed on December 1. This note covers where its lists come from and how it keeps working offline.</p>
+
+        <h2>One JSON file on this website</h2>
+        <p>The app reads its content from a single file hosted right here on vicecodeshub.com: <a href="../feed/v1/content.json">/feed/v1/content.json</a>. It is plain JSON with a <code>schemaVersion</code>, an <code>updatedAt</code> timestamp, and four lists: <code>games</code>, <code>cheats</code>, <code>news</code> and <code>checklist</code>. Each code entry carries its name, category, effect, platform inputs, a source link on this site, and a <code>verified</code> flag. Because the lists live in that file, a verified code can be added to the app without shipping a new App Store build, which is what the store listing describes too.</p>
+
+        <h2>Offline first, then a fresh copy</h2>
+        <p>When the app launches, it shows content immediately from what it already has. It first looks for the last feed it downloaded, saved as <code>content.json</code> in the app's Application Support folder. If there is no saved copy, or it can't be read, the app uses a copy of the feed bundled inside the app itself. Only if that fails too does it fall back to an empty feed.</p>
+        <p>Then it refreshes. The request goes to the feed URL with a 20-second timeout and asks iOS to skip its local HTTP cache, so the app checks the current file rather than an old stored response. The refresh runs when the app opens and when you pull down on the codes list. iOS can also run a background refresh; the app schedules its next one for no earlier than six hours later.</p>
+
+        <div class="ad-slot"><div class="ad-wrap ad-top">
+          <span class="ad-label">Advertisement</span>
+          <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4487667124440052" data-ad-slot="1896883985" data-ad-format="auto" data-full-width-responsive="true"></ins>
+          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div></div>
+
+        <h2>A bad download can't replace a good one</h2>
+        <p>In the feed loader, the downloaded file is written to disk only after it decodes successfully, and the write is atomic. If the request fails or the file isn't valid feed data, the saved copy is left untouched and the app keeps showing its offline copy. Inside the file, the decoder is forgiving about single entries: if one item in a list can't be read, that item is skipped and the rest of the list still loads.</p>
+
+        <h2>Verified codes only</h2>
+        <p>Every code in the feed has a <code>verified</code> flag, and the app's code lists only include entries where that flag is true. The same rule applies to the optional new-code alert, which you can turn on in Settings: it counts only newly seen codes marked verified, and it is checked when the app opens and on background refresh. Links in the feed are held to a similar standard. A news link opens only if it uses https, and a code image from the feed loads only from an https address; otherwise the app keeps its local tile.</p>
+
+        <h2>Why it matters to us</h2>
+        <p>Keeping the feed on our own site means we can correct or add a verified entry in one place, while the bundled copy and the saved download keep the app readable offline, and a broken update can't wipe out a good list. Vice Codes: Cheat Guide is unofficial and fan-made, and it is not affiliated with, endorsed by, or sponsored by any game publisher or platform holder.</p>
+
+        <p>Get <a href="https://apps.apple.com/us/app/vice-codes-cheat-guide/id6826790350" target="_blank" rel="noopener">Vice Codes: Cheat Guide on the App Store</a>, browse the <a href="../vice-codes.html">guides on this site</a>, or find all of our apps and channels on <a href="https://linktr.ee/DadeMadeStudios" target="_blank" rel="noopener">the Dade-Made Studios Linktree</a>.</p>
+
+        <p class="post-cta">
+          <a class="btn btn-primary" href="https://apps.apple.com/us/app/vice-codes-cheat-guide/id6826790350" target="_blank" rel="noopener">Get Vice Codes: Cheat Guide <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="../vice-codes.html">Open the guides</a>
+        </p>
+        <p class="fine">Questions or feedback? Email <a href="mailto:mdecoded303@gmail.com">mdecoded303@gmail.com</a> or visit the <a href="../contact.html">contact page</a>.</p>
+      </div>
+
+      <nav class="read-next" aria-label="More from the studio">
+        <a href="browser-flash-arcade-ruffle-math-slash.html">← Previous post: Flash arcade with Ruffle</a>
+        <a href="./">All devlog posts →</a>
+      </nav>
+    </article>
+  </main>
+
+  <div class="ad-slot"><div class="ad-wrap ad-bottom">
+    <span class="ad-label">Advertisement</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4487667124440052" data-ad-slot="9127884624" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div></div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="brand" href="../" aria-label="Dade-Made Studios home">
+          <img class="brand-mark" src="../brand/dade-made-logo-mark-96.webp" width="48" height="48" alt="" loading="lazy" decoding="async">
+          <span class="brand-type"><span class="brand-name">Dade-Made</span><span class="brand-sub">Studios</span></span>
+        </a>
+        <div class="footer-meta">
+          <p>Miami, FL</p>
+          <p>© 2026 Dade-Made Studios LLC</p>
+          <div class="socials">
+            <a href="https://www.youtube.com/@yeaireallydidit" target="_blank" rel="noopener" aria-label="YouTube Yea I Really Did It"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg></a>
+            <a href="https://www.instagram.com/dademademgmt" target="_blank" rel="noopener" aria-label="Instagram dademademgmt"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://x.com/CourtSideChaosX" target="_blank" rel="noopener" aria-label="X CourtSideChaosX"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 10.3 22.4 2h-1.8l-6.7 7.2L8.4 2H2l8.1 11.2L2 22h1.8l7.1-7.6L15.6 22H22l-7.3-11.7Zm-2.5 2.7-.8-1.1L4.6 3.3h2.8l5.2 7 .8 1.1 6.8 9.2h-2.8l-5.2-7.6Z"/></svg></a>
+            <a href="https://linktr.ee/DadeMadeStudios" target="_blank" rel="noopener" aria-label="Linktree"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.4 2.2 3.6 5 3.6 8s-1.2 5.8-3.6 8c-2.4-2.2-3.6-5-3.6-8s1.2-5.8 3.6-8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="legal-grid">
+        <div>
+          <h3>Site</h3>
+          <a href="../privacy.html">Privacy Policy</a>
+          <a href="../terms.html">Terms</a>
+          <a href="../accessibility.html">Accessibility</a>
+          <a href="../contact.html">Contact</a>
+        </div>
+        <div>
+          <h3>Super Squad Dash</h3>
+          <a href="../super-squad-dash/privacy.html">Privacy Policy</a>
+          <a href="../super-squad-dash/terms.html">Terms</a>
+        </div>
+        <div>
+          <h3>Gloopernova</h3>
+          <a href="../gloopernova/privacy.html">Privacy Policy</a>
+          <a href="../gloopernova/terms.html">Terms</a>
+        </div>
+        <div>
+          <h3>Park Crown</h3>
+          <a href="../parkcrown/privacy.html">Privacy Policy</a>
+          <a href="../parkcrown/terms.html">Terms</a>
+        </div>
+        <div>
+          <h3>Vice Codes Hub</h3>
+          <a href="../vice-codes-hub/privacy.html">Privacy Policy</a>
+          <a href="../vice-codes-hub/terms.html">Terms</a>
+          <a href="../vice-codes.html">GTA archive</a>
+        </div>
+      </div>
+      <p class="fan-disclaimer">Vice Codes Hub is an unofficial fan site and app. Not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive. All trademarks belong to their owners.</p>
+      <p class="cc-footer"><button type="button" class="cc-link" data-cookie-settings>Cookie settings</button> · <a href="../privacy.html#do-not-sell">Do Not Sell or Share My Personal Information</a></p>
+    </div>
+  </footer>
+  <script src="../studio.js" defer></script>
+  <script src="../consent.js" defer></script>
+</body>
+</html>
