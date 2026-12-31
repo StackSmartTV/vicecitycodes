@@ -779,3 +779,6 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 .legal-center { text-align: center; }
 .page-intro .updated { color: var(--on-dusk-muted); margin: 0.2rem 0 0; }
 .legal-page .card a.btn-primary { color: #fff; }
+
+/* Keep anchor-linked sections below the sticky header (2026-12-31) */
+main [id], main[id] { scroll-margin-top: 5.5rem; }
