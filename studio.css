@@ -167,7 +167,7 @@ a.nav-cta { display: none !important; }
 }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.2rem; }
 
-.hero { padding: 1.15rem 0 0.35rem; }
+.hero { padding: 1.15rem 1.2rem 0.35rem; } /* 2027-01-01: keep .wrap side padding */
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 0.92fr) minmax(300px, 1.08fr);
